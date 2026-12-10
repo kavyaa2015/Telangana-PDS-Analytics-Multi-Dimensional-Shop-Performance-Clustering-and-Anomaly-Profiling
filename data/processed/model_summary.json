@@ -1,0 +1,24 @@
+{
+  "n_shops": 17491,
+  "n_features": 10,
+  "pca_variance_explained_pct": [
+    28.7,
+    16.0
+  ],
+  "chosen_k": 4,
+  "silhouette_at_chosen_k": 0.209,
+  "dbscan_eps": 1.902,
+  "dbscan_min_samples": 10,
+  "dbscan_clusters": 5,
+  "dbscan_noise_shops": 396,
+  "dbscan_noise_pct": 2.3,
+  "urban_districts_used_as_proxy": [
+    "Hyderabad",
+    "Medchal",
+    "Ranga Reddy"
+  ],
+  "urban_shop_pct": 12.8,
+  "cluster_purity_urban_rural": 0.944,
+  "purity_baseline_majority_class": 0.872,
+  "anomaly_shops": 588
+}

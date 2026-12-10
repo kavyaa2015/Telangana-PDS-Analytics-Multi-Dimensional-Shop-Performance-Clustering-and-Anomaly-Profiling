@@ -1,0 +1,12 @@
+{
+  "transaction_rows": 499648,
+  "card_status_rows": 500241,
+  "location_rows": 17434,
+  "shops_in_transactions": 17491,
+  "months_covered": 29,
+  "first_month": "2023-01",
+  "last_month": "2025-05",
+  "rows_without_card_info": 154,
+  "rows_without_location": 4420,
+  "shops_without_coordinates": 327
+}
